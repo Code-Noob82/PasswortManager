@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		CE75F1DC2C8B129A001AD0A3 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F1DB2C8B129A001AD0A3 /* main.swift */; };
+		DDE358392D353727005C7453 /* TresorItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDE358382D353727005C7453 /* TresorItem.swift */; };
+		DDE3583B2D353A8A005C7453 /* Tresor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDE3583A2D353A8A005C7453 /* Tresor.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -25,6 +27,8 @@
 /* Begin PBXFileReference section */
 		CE75F1D82C8B129A001AD0A3 /* Password Manager */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Password Manager"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE75F1DB2C8B129A001AD0A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		DDE358382D353727005C7453 /* TresorItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TresorItem.swift; sourceTree = "<group>"; };
+		DDE3583A2D353A8A005C7453 /* Tresor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tresor.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,6 +62,8 @@
 			isa = PBXGroup;
 			children = (
 				CE75F1DB2C8B129A001AD0A3 /* main.swift */,
+				DDE358382D353727005C7453 /* TresorItem.swift */,
+				DDE3583A2D353A8A005C7453 /* Tresor.swift */,
 			);
 			path = "Password Manager";
 			sourceTree = "<group>";
@@ -90,7 +96,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1540;
-				LastUpgradeCheck = 1540;
+				LastUpgradeCheck = 1620;
 				TargetAttributes = {
 					CE75F1D72C8B129A001AD0A3 = {
 						CreatedOnToolsVersion = 15.4;
@@ -121,6 +127,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				CE75F1DC2C8B129A001AD0A3 /* main.swift in Sources */,
+				DDE358392D353727005C7453 /* TresorItem.swift in Sources */,
+				DDE3583B2D353A8A005C7453 /* Tresor.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -161,6 +169,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -224,6 +233,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -249,6 +259,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
@@ -258,6 +269,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};

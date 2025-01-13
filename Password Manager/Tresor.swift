@@ -1,0 +1,80 @@
+//
+//  Tresor.swift
+//  Password Manager
+//
+//  Created by Dominik Baki on 13.01.25.
+//
+
+import Foundation
+
+//Aufgabe 1.3 Tresor anlegen
+
+class Tresor {
+    private var masterPassword: String // Masterpasswort (privat)
+    var items: [TresorItem] = []
+    
+    init(masterPassword: String) {
+        self.masterPassword = masterPassword
+    }
+    
+    func addItem(_ item: TresorItem) {
+        items.append(item)
+    }
+    
+    func printAllItems(password: String){
+        if password == masterPassword {
+            print("Alle Passwörter:")
+            for item in items {
+                print("""
+                          ID: \(item.id)
+                     Website: \(item.website)
+                    UserName: \(item.userName)
+                    Passwort: \(item.pw)
+                    """)
+            }
+        }else {
+            print("Falsches Passwort!")
+        }
+    }
+    //Aufgabe 1.4 Methode um neue Items zu erstellen.
+    func createNewItem() -> TresorItem {
+        print ("Bitte gib deinen Benutzer Namem ein:")
+        let userName = readLine()!
+        print ("Bitte gib deine Website ein:")
+        let website = readLine()!
+        print ("Bitte gib dein Passwort ein:")
+        let pw = readLine()!
+        print ("Passwort wiederholen:") // Aufgabe 1.6
+        let pw2 = readLine()!
+        if pw != pw2 {
+            print("Passwörter stimmen nicht überein!")
+            exit(0)
+        }else {
+            let id = UUID()  // BONUS
+            return TresorItem(id: id, website: website, userName: userName, pw: pw)
+        }
+    }
+    //Aufgabe 1.5 Menü im Tresor aufsetzten.
+    func menu() {
+        print("""
+            [1] Passwort hinzufügen
+            [2] Alle Passwörter anzeigen
+            [3] Exit
+            """)
+        let choice = readLine()!
+        switch choice {
+            case "1":
+            let item = createNewItem()
+            addItem(item)
+            case "2":
+            print("Bitte gib das Masterpasswort ein:")
+            let masterPassword = readLine()!
+            printAllItems(password: masterPassword)
+            case "3":
+            print("Bye!")
+            exit (0)
+            default:
+            menu()
+        }
+    }
+}
