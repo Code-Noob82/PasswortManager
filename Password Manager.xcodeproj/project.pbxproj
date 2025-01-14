@@ -10,6 +10,7 @@
 		CE75F1DC2C8B129A001AD0A3 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F1DB2C8B129A001AD0A3 /* main.swift */; };
 		DDE358392D353727005C7453 /* TresorItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDE358382D353727005C7453 /* TresorItem.swift */; };
 		DDE3583B2D353A8A005C7453 /* Tresor.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDE3583A2D353A8A005C7453 /* Tresor.swift */; };
+		DDFC0C532D368F5B00782DE0 /* Closures.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDFC0C522D368F5B00782DE0 /* Closures.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -29,6 +30,7 @@
 		CE75F1DB2C8B129A001AD0A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		DDE358382D353727005C7453 /* TresorItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TresorItem.swift; sourceTree = "<group>"; };
 		DDE3583A2D353A8A005C7453 /* Tresor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tresor.swift; sourceTree = "<group>"; };
+		DDFC0C522D368F5B00782DE0 /* Closures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Closures.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -64,6 +66,7 @@
 				CE75F1DB2C8B129A001AD0A3 /* main.swift */,
 				DDE358382D353727005C7453 /* TresorItem.swift */,
 				DDE3583A2D353A8A005C7453 /* Tresor.swift */,
+				DDFC0C522D368F5B00782DE0 /* Closures.swift */,
 			);
 			path = "Password Manager";
 			sourceTree = "<group>";
@@ -127,6 +130,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				CE75F1DC2C8B129A001AD0A3 /* main.swift in Sources */,
+				DDFC0C532D368F5B00782DE0 /* Closures.swift in Sources */,
 				DDE358392D353727005C7453 /* TresorItem.swift in Sources */,
 				DDE3583B2D353A8A005C7453 /* Tresor.swift in Sources */,
 			);

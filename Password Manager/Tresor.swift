@@ -50,8 +50,8 @@ class Tresor {
             print("Passwörter stimmen nicht überein!")
             exit(0)
         }else {
-            let id = UUID()  // BONUS
-            return TresorItem(id: id, website: website, userName: userName, pw: pw)
+            _ = UUID()  // BONUS
+            return TresorItem(website: website, userName: userName, pw: pw)
         }
     }
     //Aufgabe 1.5 Menü im Tresor aufsetzten.
@@ -75,6 +75,17 @@ class Tresor {
             exit (0)
             default:
             menu()
+        }
+    }
+    
+    //Aufgabe 2.3 in Methode einbauen.
+    func searchAllNames(name: String) {
+        for item in items {
+            if nameGleich(item, name) {
+                print("Nutzername: \(name) in Item Nr. \(item.id) gefunden!")
+            } else {
+                print ("Nicht \(name), sondern \(item.userName) gefunden!")
+            }
         }
     }
 }
