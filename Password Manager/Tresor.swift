@@ -63,17 +63,17 @@ class Tresor {
             """)
         let choice = readLine()!
         switch choice {
-            case "1":
+        case "1":
             let item = createNewItem()
             addItem(item)
-            case "2":
+        case "2":
             print("Bitte gib das Masterpasswort ein:")
             let masterPassword = readLine()!
             printAllItems(password: masterPassword)
-            case "3":
+        case "3":
             print("Bye!")
             exit (0)
-            default:
+        default:
             menu()
         }
     }
@@ -87,5 +87,20 @@ class Tresor {
                 print ("Nicht \(name), sondern \(item.userName) gefunden!")
             }
         }
+    }
+    
+    //Aufgabe 3.1 Tresor Items sortieren.
+    func sortAllItems() {
+        items.sort(by: { $0.website < $1.website })
+    }
+    
+    //Aufgabe 3.2 Tresor Items filtern.
+    func filterForWebsite(site: String) -> [TresorItem] {
+        items.filter { $0.website.contains (site)}
+    }
+    
+    //Aufgabe 3.3 Print and Sort
+    func filterAndSort() {
+        items.sorted(by: { $0.website < $1.website }).forEach { print($0.website) }
     }
 }
