@@ -32,6 +32,15 @@ class Tresor {
                     UserName: \(item.userName)
                     Passwort: \(item.pw)
                     """)
+                
+                // 4.2 Erreichbarkeit der Webseite mit Callback
+                print ("--------------------")
+                print ("Starte Überprüfung für \(item.website)...")
+                item.checkWebsite { if $0 {
+                    print("Die Website ist erreichbar!")
+                }else{
+                    print("Die Website ist nicht erreichbar!")} }
+                    
             }
         }else {
             print("Falsches Passwort!")

@@ -24,4 +24,12 @@ struct TresorItem: Identifiable, CustomStringConvertible {
         print ("Ausführung der Aktion gestartet...")
         aktion()
     }
+    
+    // 4.2 Erreichbarkeit der Webseite mit Callback
+    func checkWebsite(completion: (Bool) -> Void) {
+        print("....Teste \(website)")
+        sleep(1)
+        var isWebsiteValid = Bool.random()
+        completion(isWebsiteValid)
+    }
 }
