@@ -19,6 +19,7 @@ class Tresor {
     
     func addItem(_ item: TresorItem) {
         items.append(item)
+        print("Eintrag erfolgreich hinzugefügt!")
     }
     
     func printAllItems(password: String){
