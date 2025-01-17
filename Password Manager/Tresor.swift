@@ -38,8 +38,10 @@ class Tresor {
                 print ("Starte Überprüfung für \(item.website)...")
                 item.checkWebsite { if $0 {
                     print("Die Website ist erreichbar!")
+                    print ("--------------------")
                 }else{
-                    print("Die Website ist nicht erreichbar!")} }
+                    print("Die Website ist nicht erreichbar!")
+                    print ("--------------------")} }
                     
             }
         }else {

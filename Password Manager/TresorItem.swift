@@ -29,7 +29,7 @@ struct TresorItem: Identifiable, CustomStringConvertible {
     func checkWebsite(completion: (Bool) -> Void) {
         print("....Teste \(website)")
         sleep(1)
-        var isWebsiteValid = Bool.random()
+        let isWebsiteValid = Bool.random()
         completion(isWebsiteValid)
     }
 }

@@ -11,10 +11,16 @@ import Foundation
 
 struct Button {
     let title: String
-    let action: () -> Void
+    var action: () -> Void //Aufgabe 4.3 Button erweitern
     
     func click() {
-        print("Button \(title) wurde geklickt.")
+        print("\(title) wurde geklickt.")
         action()
+    }
+    
+//Aufgabe 4.3 Button erweitern
+    mutating func changeAction(newAction: @escaping () -> Void){
+        print("Aktion für Button \(title) wurde geändert.")
+        self.action = newAction
     }
 }
